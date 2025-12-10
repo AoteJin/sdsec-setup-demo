@@ -1,0 +1,9 @@
+[submodule "riscv-openocd-security"]
+	path = riscv-openocd-security
+	url = https://github.com/AoteJin/riscv-openocd-security.git
+[submodule "riscv-isa-sim-sdsec"]
+	path = riscv-isa-sim-sdsec
+	url = https://github.com/AoteJin/riscv-isa-sim-sdsec.git
+[submodule "riscv-pk"]
+	path = riscv-pk
+	url = https://github.com/riscv-software-src/riscv-pk.git
