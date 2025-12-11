@@ -39,7 +39,7 @@ You will also need:
 ```bash
 cd riscv-openocd-security
 ./bootstrap
-./configure --prefix=$RISCV --enable-remote-bitbang --enable-jtag_vpi
+./configure 
 make
 make install
 cd ..
@@ -90,8 +90,10 @@ The application can be built in two modes:
     make pk_elf
     ```
     This generates `a.pk.out`.
-    
+
+    ```bash
     cd ../..
+    ```
 
 ## Running the Demo
 
