@@ -123,16 +123,16 @@ spike --rbb-port=2345 --isa=rv64g_sdsec pk tests/application/a.pk.out
 Before launching Spike, you can set environment variables to initialize the `MDBGEN` and `msdcfg` CSRs for testing purposes.
 
 The `msdcfg` register uses the following temporary field allocation:
-- `MSDCFG_SDETRCALW` (0x80)
-- `MSDCFG_VSDEDBGALW`(0x100)
-- `MSDCFG_UDEDBGALW` (0x200)
+- `MSDCFG_SDETRCALW` (0x1)
+- `MSDCFG_VSDEDBGALW`(0x2)
+- `MSDCFG_UDEDBGALW` (0x4)
 
 **Example Configuration:**
 
 To enable Supervisor debug allow bits:
 
 ```bash
-export RISCV_MSDCFG_INIT=0x80  
+export RISCV_MDTCFG_INIT=0x1
 ```
 
 ### 2. Launch OpenOCD
